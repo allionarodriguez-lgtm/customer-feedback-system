@@ -1,0 +1,11 @@
+.wrapper { display: flex; flex-direction: column; gap: .5rem; }
+.label { font-size: .8rem; font-weight: 500; color: var(--muted); text-transform: uppercase; letter-spacing: .08em; }
+.stars { display: flex; gap: .3rem; }
+.star {
+  background: none; border: none; cursor: pointer;
+  font-size: 2rem; color: var(--border);
+  transition: color .15s, transform .15s; line-height: 1;
+}
+.star:hover, .star.filled { color: var(--accent); }
+.star:hover { transform: scale(1.2); }
+.ratingLabel { font-size: .8rem; color: var(--accent); font-weight: 500; }

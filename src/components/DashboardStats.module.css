@@ -1,0 +1,14 @@
+.grid { display: grid; grid-template-columns: repeat(3, 1fr) 2fr; gap: .8rem; }
+@media (max-width: 900px) { .grid { grid-template-columns: 1fr 1fr; } .ratingDist { grid-column: 1 / -1; } }
+@media (max-width: 520px) { .grid { grid-template-columns: 1fr; } }
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.1rem 1.3rem; display: flex; flex-direction: column; gap: .4rem; }
+.cardLabel { font-size: .75rem; color: var(--muted); text-transform: uppercase; letter-spacing: .08em; }
+.cardValue { font-family: 'Syne', sans-serif; font-weight: 800; font-size: 1.6rem; }
+.gold { color: var(--accent); }
+.ratingDist { gap: .8rem; }
+.bars { display: flex; flex-direction: column; gap: .45rem; }
+.barRow { display: flex; align-items: center; gap: .6rem; }
+.starNum { font-size: .78rem; color: var(--muted); width: 22px; flex-shrink: 0; text-align: right; }
+.barTrack { flex: 1; height: 6px; background: var(--surface2); border-radius: 99px; overflow: hidden; }
+.barFill { height: 100%; background: var(--accent); border-radius: 99px; transition: width .6s cubic-bezier(.4,0,.2,1); }
+.barCount { font-size: .78rem; color: var(--muted); width: 18px; flex-shrink: 0; }

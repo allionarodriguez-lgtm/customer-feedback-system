@@ -1,0 +1,28 @@
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.8rem; transition: border-color .3s; }
+.editing { border-color: var(--accent); }
+.heading { font-family: 'Syne', sans-serif; font-weight: 700; font-size: 1.15rem; margin-bottom: 1.4rem; }
+.field { display: flex; flex-direction: column; gap: .4rem; margin-bottom: 1.1rem; }
+.label { font-size: .8rem; font-weight: 500; color: var(--muted); text-transform: uppercase; letter-spacing: .08em; }
+.input {
+  background: var(--surface2); border: 1px solid var(--border); border-radius: 8px;
+  color: var(--text); font-family: 'DM Sans', sans-serif; font-size: .95rem;
+  padding: .65rem .9rem; outline: none; transition: border-color .2s, box-shadow .2s;
+  resize: vertical; width: 100%;
+}
+.input::placeholder { color: var(--muted); }
+.input:focus { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(245,200,66,.12); }
+.errInput { border-color: var(--accent2) !important; }
+.err { font-size: .78rem; color: var(--accent2); }
+.actions { display: flex; gap: .8rem; margin-top: 1.4rem; }
+.btnPrimary {
+  flex: 1; padding: .7rem 1.2rem; background: var(--accent); color: #0d0f14;
+  border: none; border-radius: 8px; font-family: 'Syne', sans-serif;
+  font-weight: 700; font-size: .9rem; cursor: pointer; transition: opacity .2s, transform .1s;
+}
+.btnPrimary:hover { opacity: .88; transform: translateY(-1px); }
+.btnGhost {
+  padding: .7rem 1.2rem; background: transparent; color: var(--muted);
+  border: 1px solid var(--border); border-radius: 8px; font-size: .9rem;
+  cursor: pointer; transition: border-color .2s, color .2s;
+}
+.btnGhost:hover { border-color: var(--muted); color: var(--text); }

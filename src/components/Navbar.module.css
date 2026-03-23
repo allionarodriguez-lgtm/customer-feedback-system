@@ -1,0 +1,24 @@
+.nav {
+  position: sticky; top: 0; z-index: 100;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0 2rem; height: 64px;
+  background: rgba(13,15,20,.85);
+  backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--border);
+}
+.brand { display: flex; align-items: center; gap: .6rem; }
+.dot {
+  width: 10px; height: 10px; border-radius: 50%;
+  background: var(--accent); box-shadow: 0 0 10px var(--accent);
+  animation: pulse 2s infinite;
+}
+@keyframes pulse {
+  0%,100% { box-shadow: 0 0 8px var(--accent); }
+  50%      { box-shadow: 0 0 20px var(--accent); }
+}
+.title { font-family: 'Syne', sans-serif; font-weight: 800; font-size: 1.25rem; }
+.stats { display: flex; align-items: center; gap: 1.2rem; }
+.stat { display: flex; flex-direction: column; align-items: center; }
+.statVal { font-family: 'Syne', sans-serif; font-weight: 700; font-size: 1.1rem; color: var(--accent); }
+.statLabel { font-size: .7rem; color: var(--muted); text-transform: uppercase; letter-spacing: .08em; }
+.divider { width: 1px; height: 32px; background: var(--border); }
